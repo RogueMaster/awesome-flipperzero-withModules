@@ -146,6 +146,10 @@
 - [`The Mayhem Fin` ESP32 with WiFi, BT/BLE, Micro-SD, Camera, Flashlight, NRF24/CC1101, and more.](https://github.com/eried/flipperzero-mayhem)
 - [Flipper Skin (By Unknown)](https://www.dropbox.com/sh/qae45juc44ukzib/AADEqb8G2rcyeIj6ZcKStqs7a?dl=0)
 - [`Flipper-Zero-Backpacks` Backpack addon boards with ESP32, Raspberry Pi, Protoboards etc.](https://github.com/Chrismettal/flipper-zero-backpacks)
+- [`Electronic Cats Flipper Add-Ons` Open hardware files, 3D cases and docs for Electronic Cats' Flipper Zero add-on boards (Marauder, MagSpoof and more).](https://github.com/ElectronicCats/flipper-addons)
+- [`Flipper MCP2515 CANBUS` MCP2515 add-on board and app to sniff and inject CAN Bus traffic.](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS)
+- [`Flipper RS485 Modbus` RS485 add-on board and app to sniff and inject Modbus RTU packets.](https://github.com/ElectronicCats/flipper-rs485modbus)
+- [`Flipper ENC28J60 Ethernet` ENC28J60 add-on board and app to capture packets, monitor traffic and scan wired Ethernet networks.](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet)
 
 ## Off-device & Debugging
 - [`Official Web Interface` Web interface to interact with Flipper, including Paint and SUB/IR analyzer.](https://lab.flipper.net/)
