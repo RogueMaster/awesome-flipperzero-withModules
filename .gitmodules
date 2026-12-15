@@ -46,3 +46,6 @@
 [submodule "fw/mntm"]
 	path = fw/mntm
 	url = https://github.com/Next-Flip/Momentum-Firmware.git
+[submodule "PLAYGROUND"]
+	path = PLAYGROUND
+	url = https://github.com/RogueMaster/Flipper.git
