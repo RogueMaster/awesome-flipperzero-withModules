@@ -90,6 +90,7 @@
 - [`Servo Tester` Servo Tester App](https://github.com/mhasbini/ServoTesterApp)
 - [`Duckwalk` A jiggler that doesn't look like one: a rubber duck walks the pointer on random curves over USB or Bluetooth.](https://github.com/arudaev/duckwalk)
 - [`Tesla Mod` Tesla CAN bus toolkit using an MCP2515 CAN module on GPIO: live BMS dashboard, candump-format CAN capture, Track Mode, and Autopilot/FSD feature toggles. ESP32 port included.](https://github.com/hypery11/flipper-tesla-fsd)
+- [`Agent Bridge` Shows Claude Code, Cursor and pi agent sessions on the Flipper over Bluetooth, lets you answer Claude Code permission prompts with Allow or Deny, and gives agents MCP tools to use the Flipper.](https://github.com/nikheal25/flipper-agent-bridge)
 
 ## Firmwares & Tweaks
 
